@@ -1,0 +1,84 @@
+*{
+    margin:0;
+    padding:0;
+}
+.login-page{
+    height:99.5vh;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./assets/rdr2.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: contain;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+.login-box{
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.706);
+    border-radius: 5%;
+}
+.login-box:hover{
+    border: 2px solid black;
+    box-shadow: 25px 25px 25px rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.814);
+}
+.login-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 25px;
+    font-size: larger;
+    font-style: bold;
+    color:white;
+}
+.login-data input{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-color: white;
+}
+.login-heading{
+    height:70px;
+    font-size:  35px;
+    font-weight: bolder;
+    color: white;
+}
+.login-heading h4:hover{
+    color:red;
+}
+
+.login-button button{
+    padding: 10px 25px 10px 25px;
+    background-color: rgb(255, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    border-radius: 20px;
+    border: none;
+}   
+.login-button button:hover{
+    background-color: black;
+    color: white;
+    font-style: bold;
+    box-shadow: 5px 10px 15px rgb(255, 0, 0);
+}
+.dir-to-signup{
+    padding-top: 25px;
+    font-size:large
+}
+
